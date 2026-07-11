@@ -41,7 +41,7 @@
 ### 🎓 Education
 
 * **B.S. in Software Engineering**  
-  *Sir Syed University of Engineering and Technology, Karachi* (Oct 2022 – Present)
+  *Sir Syed University of Engineering and Technology, Karachi* (Oct 2022 – July 2026)
 
 ---
 
