@@ -2,6 +2,9 @@
 
 Software Engineering graduate passionate about building scalable, high-performance applications across **Mobile, Web, and Cloud**. I focus on clean architecture, responsive user interfaces, and pragmatic engineering.
 
+[![XERJ Corpus Hub contributor](https://hub.xerj.org/contributors/mudasirunar/badge.svg)](https://hub.xerj.org/contributors/mudasirunar)
+
+
 ### 🔭 What I'm Currently Working On
 - 📱 **Mobile Development**: Native Android (*Kotlin, Java, Jetpack Compose, Room DB*) & Cross-Platform (*Flutter & Dart*)
 - 🌐 **Web Development**: Modern web applications with *Next.js, React, TypeScript & Tailwind CSS*
@@ -83,6 +86,7 @@ Software Engineering graduate passionate about building scalable, high-performan
 - Offline-first job application tracking system with bidirectional Cloud Firestore synchronization.
 - **Stack**: Kotlin, Jetpack Compose, Room DB, React 18, Vite, WorkManager, Supabase Storage.
 - Features multi-tier search ranking, instant zip backup engine, and automated unit test suite.
+- **Open-source recognition**: Selected for the [XERJ Corpus Hub](https://hub.xerj.org/contributors/mudasirunar) as a reference implementation for AI coding agents.
 
 ---
 
