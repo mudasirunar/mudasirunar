@@ -68,7 +68,7 @@ Software Engineering graduate passionate about building scalable, high-performan
 
 ## 💼 Work Experience
 
-- **Flutter Developer Intern** — *ANAS TECHNOLOGIES* `(Sept 2026 – Present)`  
+- **Flutter Developer Intern** — *ANAS TECHNOLOGIES* `(Sept 2026 – Nov 2026)`  
   Engineering cross-platform mobile apps with Flutter & Dart, Clean Architecture, Provider, and Cloud Firestore.
 - **Web Development Intern** — *GitXol* `(June 2026 – Present)`  
   Building responsive web components, dynamic XML sitemaps, technical SEO (Schema.org JSON-LD), and media optimizations.
