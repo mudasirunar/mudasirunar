@@ -77,6 +77,12 @@ Software Engineering graduate passionate about building scalable, high-performan
 
 ## 🚀 Featured Projects
 
+### <img src="https://tensorvale.dev/icons/tensorvale-icon-192.png" width="20" height="20" align="absmiddle" alt="TensorVale" /> [TensorVale — Technical Engineering Publication](https://tensorvale.dev)
+- Independent publication with **24 in-depth guides across 8 desks** (AI, Web Dev, Cloud, Data, Security, Hardware, Tools & Cheat Sheets).
+- **Stack**: Next.js 16 (`output: 'export'`), React 19, TypeScript, Tailwind CSS v4, MDX, Cloud Firestore, Cloudflare Pages.
+- Built with unified `@graph` JSON-LD SEO, typo-tolerant `⌘K` search, interactive simulators, RSS/llms.txt feeds, and automated link/SEO tests.
+
+
 ### ⚡ [AI-Powered Electricity Bill Optimizer](https://github.com/mudasirunar/bill-optimizer) *(Final Year Project)*
 - Platform for residential & commercial load forecasting and progressive tariff optimization.
 - **Stack**: Python, Flask, TensorFlow (Bi-LSTM), Scikit-learn, Docker, DigitalOcean, Jetpack Compose client & Web dashboard.
